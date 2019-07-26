@@ -26,6 +26,10 @@ SGTIN partition
 ------------------
 https://www.epc-rfid.info/sgtin-partition-values
 
+JAN code
+--------
+https://www.dsri.jp/jan/about_jan.html
+
 EPC oss decoder
 ------------------
 [EPC encoding and decoding library for java](https://github.com/jlcout/epctagcoder)
