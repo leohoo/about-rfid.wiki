@@ -33,3 +33,5 @@ https://www.dsri.jp/jan/about_jan.html
 EPC oss decoder
 ------------------
 [EPC encoding and decoding library for java](https://github.com/jlcout/epctagcoder)
+
+[Online Encoder/Decoder](http://www.kentraub.net/tools/tagxlate/EPCEncoderDecoder.html)
